@@ -1,0 +1,71 @@
+.topdiv{
+    display: flex;
+    justify-content: space-between;
+    background-color: hsl(226, 25%, 17%);
+    padding: 15px;
+    border-radius: 15px;
+}
+*{
+    padding: 10px;
+}
+
+body{
+    background-color: #040918;
+}
+
+.buttons{
+    height: fit-content;
+    width: fit-content;
+    border: 0 solid black;
+    border-radius: 15px;
+    background-color: hsl(225, 23%, 24%);
+    padding: 10px;
+    color: white;
+}
+
+.hovered{
+    height: fit-content;
+    width: 45px;
+    border: 0 solid black;
+    border-radius: 15px;
+    background-color: hsl(3, 86%, 64%);
+    padding: 10px;
+    color: white;
+}
+
+.extension{
+    height: 200px;
+    width:350px;
+    background-color: hsl(226, 25%, 17%);
+    border-radius: 15px;
+    border: 1 solid hsl(226, 11%, 37%);
+    padding: 0px;
+}
+
+.removebutton{
+    height: fit-content;
+    width: fit-content;
+    border: 1 solid white;
+    border-radius: 15px;
+    padding: 10px;
+    color: white;
+    background-color: hsl(226, 25%, 17%) ;
+}
+.on{
+    border-radius: 10px;
+    border: none;
+    background-color: hsl(3, 86%, 64%);
+}
+
+.extensions{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 15px;
+    place-items: center;
+}
+
+.off{
+    border-radius: 10px;
+    border: none;
+    background-color: hsl(0, 0%, 78%);
+}
